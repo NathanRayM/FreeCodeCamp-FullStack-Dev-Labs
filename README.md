@@ -139,10 +139,10 @@ FreeCodeCamp-FullStack-Dev-Labs/
 │   │    │── build-a-one-time-password-generator
 │   │    └── build-an-event-rsvp
 │   │
-│   ├── css-libraries-and-frameworks
+│   ├── css-libraries-and-frameworks/
 │   │    └── build-a-music-shopping-cart-page
 │   │
-│   ├── typescript-fundamentals
+│   ├── typescript-fundamentals/
 │   │    │── build-a-motorcycle-shop
 │   │    └── build-a-product-showcase
 │   │
@@ -154,7 +154,9 @@ FreeCodeCamp-FullStack-Dev-Labs/
 │        └── build-a-digital-pet-game
 │
 ├── relatiional-databases/
-│   └── build-a-celestial-bodies-database
+│    ├── build-a-celestial-bodies-database
+│    ├── build-a-world-cup-database
+│    └── build-a-salon-appointment-scheduler
 │
 └── README.md         # This file
 ```
